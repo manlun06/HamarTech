@@ -1,0 +1,6 @@
+# Keep local account/session records private if Apache serves this folder directly.
+RewriteEngine On
+RewriteRule ^\.hamartech-data(?:/|$) - [F,L]
+<FilesMatch "^(server\.mjs|package\.json|pnpm-lock\.yaml|README\.md|\.env.*)$">
+  Require all denied
+</FilesMatch>
