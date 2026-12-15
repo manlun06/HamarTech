@@ -1,0 +1,12 @@
+HAMARTECH – LOKAL FORHÅNDSVISNING
+
+Denne pakken viser nettsiden direkte i nettleser fra en vanlig HTML-fil. Den trenger ikke Node.js, npm, installasjon eller en server.
+
+Slik åpner du den i VS Code:
+1. Pakk ut hele ZIP-filen.
+2. Åpne den utpakkede mappen i VS Code.
+3. Åpne index.html og velg forhåndsvisning med HTML Preview-utvidelsen du bruker.
+   Du kan også dobbeltklikke index.html for å åpne siden i standardnettleseren.
+
+Alle sidene åpnes fra index.html, og navigering mellom dem virker lokalt. Bilder fra Unsplash trenger internettforbindelse. Konto kan opprettes lokalt i nettleseren på denne maskinen; kontoen synkroniseres ikke til andre enheter. Ikke bruk et passord du bruker andre steder. Ekte billettsalg krever fortsatt en tilkoblet billettjeneste. Programdatoene er 15.–19. februar 2027.
+

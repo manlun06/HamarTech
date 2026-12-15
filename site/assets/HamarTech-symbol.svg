@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-label="HamarTech kontrollersymbol">
+  <g fill="none" stroke="#b7a8ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="7">
+    <path d="M62 48h67a16 16 0 0 1 0 32H94v16"/>
+    <path d="M68 94h84c23 0 42 16 47 39l10 47c3 15-7 25-22 23l-14-2c-10-1-18-7-24-15l-13-18H84l-13 18c-6 8-14 14-24 15l-14 2c-15 2-25-8-22-23l10-47c5-23 24-39 47-39Z"/>
+    <path d="M54 124v28m-14-14h28"/>
+    <circle cx="151" cy="126" r="4" fill="#b7a8ff" stroke="none"/>
+    <circle cx="169" cy="142" r="4" fill="#b7a8ff" stroke="none"/>
+    <circle cx="133" cy="142" r="4" fill="#b7a8ff" stroke="none"/>
+    <circle cx="151" cy="158" r="4" fill="#b7a8ff" stroke="none"/>
+    <circle cx="94" cy="154" r="10"/>
+    <circle cx="123" cy="154" r="10"/>
+  </g>
+</svg>

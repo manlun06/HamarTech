@@ -1,0 +1,145 @@
+/* HamarTech page refinements — scoped to requested routes */
+.site-header .header-actions{gap:clamp(22px,2.6vw,38px);margin-left:clamp(18px,2vw,30px)}
+.site-header .header-account{margin-left:8px;min-width:108px;justify-content:center}
+.route-page.program-page .program-title-band{padding-bottom:clamp(32px,5vw,62px)}
+.route-page.program-page .program-shell{width:min(100%,1480px);padding-inline:clamp(20px,4vw,68px)}
+.route-page.program-page .program-heading-row{gap:clamp(28px,5vw,76px);margin-top:30px}
+.route-page.program-page .program-heading-row>div:first-child{max-width:900px}
+.route-page.program-page .program-heading-row p{max-width:68ch;line-height:1.65}
+.route-page.program-page .program-edition{flex:0 0 180px;padding:16px 20px;border-left:1px solid #ffffff30}
+.route-page.program-page .program-listing{padding-top:clamp(26px,4vw,50px)}
+.route-page.program-page .program-toolbar{gap:16px;margin-bottom:24px}
+.route-page.program-page .program-toolbar .search-box{min-height:58px}
+.route-page.program-page .program-view-tabs{margin:22px 0 30px}
+.route-page.program-page .program-filter-panel{margin-block:18px 28px}
+.route-page.program-page .program-row{min-height:188px;grid-template-columns:minmax(150px,218px) minmax(0,1fr) minmax(150px,200px);gap:clamp(16px,2.6vw,34px);padding:16px}
+.route-page.program-page .program-row-image{height:100%;min-height:152px;object-fit:cover}
+.route-page.program-page .program-row-copy,.route-page.program-page .program-row-actions{align-self:center}
+.route-page.program-page .program-row-title{line-height:1.2}
+.route-page.ticket-page{padding:clamp(30px,5vw,66px) clamp(16px,3vw,30px) 88px}
+.route-page.ticket-page .ticket-shell{width:min(100%,1180px)}
+.route-page.ticket-page .ticket-heading{margin:42px 0 28px}
+.route-page.ticket-page .ticket-heading>p{max-width:62ch;line-height:1.7}
+.route-page.ticket-page .ticket-demo-notice{grid-template-columns:190px minmax(0,1fr);max-width:none;margin-bottom:26px;line-height:1.65}
+.route-page.ticket-page .ticket-layout{grid-template-columns:minmax(0,1.35fr) minmax(290px,.8fr);gap:clamp(20px,3vw,38px)}
+.route-page.ticket-page .ticket-form-section{padding-block:24px}
+.route-page.ticket-page .ticket-form label{gap:8px}
+.route-page.ticket-page .ticket-form input,.route-page.ticket-page .ticket-form select{min-height:48px;border-radius:3px}
+.route-page.ticket-page .ticket-summary{position:sticky;top:95px;align-self:start}
+.route-page.ticket-page .ticket-submit{min-height:52px;width:100%;margin-top:22px}
+.route-page.ticket-page .ticket-confirmation{max-width:780px;margin:28px auto;padding:clamp(24px,5vw,52px)}
+.route-page.map-section.route-map-page{padding:clamp(44px,6vw,86px) 0}
+.route-page.map-section.route-map-page .map-layout{grid-template-columns:minmax(280px,.8fr) minmax(0,1.2fr);align-items:center;gap:clamp(28px,5vw,76px)}
+.route-page.map-section.route-map-page .map-copy>p{max-width:48ch;line-height:1.75}
+.route-page.map-section.route-map-page .place-card{margin-block:24px 14px}
+.route-page.map-section.route-map-page .map-content{min-width:0}
+.route-page.map-section.route-map-page .map-frame{min-height:420px}
+.route-page.about-page .about-page-inner{padding-top:clamp(38px,6vw,82px);padding-bottom:84px}
+.route-page.about-page .route-heading{max-width:1040px;margin:0 0 clamp(34px,5vw,64px)}
+.route-page.about-page .route-heading h1{max-width:10ch;font-size:clamp(50px,8vw,106px);line-height:.93;letter-spacing:-.06em}
+.route-page.about-page .route-heading>p{max-width:56ch;font-size:clamp(18px,1.7vw,23px);line-height:1.7}
+.route-page.about-page .about-story{max-width:none;margin:0 0 60px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(280px,1fr);gap:clamp(28px,5vw,72px);align-items:start;padding:clamp(24px,3vw,38px);background:#f3eff7}
+.route-page.about-page .about-story>p{max-width:62ch;margin:0;font-size:clamp(17px,1.5vw,21px);line-height:1.8}
+.route-page.about-page .about-points{margin:0;padding:8px 0 0;border:0;gap:16px}
+@media(max-width:760px){.site-header .header-actions{gap:12px;margin-left:auto}.site-header .header-account{min-width:0;margin-left:0;padding-inline:10px}.route-page.program-page .program-heading-row{align-items:flex-start;flex-direction:column;gap:22px}.route-page.program-page .program-edition{flex-basis:auto;border-left:0;border-top:1px solid #ffffff30;padding-left:0}.route-page.program-page .program-row{grid-template-columns:96px minmax(0,1fr);gap:13px;padding:12px}.route-page.program-page .program-row-image{min-height:118px}.route-page.program-page .program-row-actions{grid-column:1/-1}.route-page.ticket-page .ticket-demo-notice{grid-template-columns:1fr;gap:6px}.route-page.ticket-page .ticket-layout{grid-template-columns:1fr}.route-page.ticket-page .ticket-summary{position:static}.route-page.map-section.route-map-page .map-layout{grid-template-columns:1fr}.route-page.map-section.route-map-page .map-frame{min-height:330px}.route-page.about-page .about-story{grid-template-columns:1fr;gap:18px;padding:20px}.route-page.about-page .about-points{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}}
+/* Final responsive and route-specific refinements */
+@media (min-width: 761px) {
+  body .site-header .main-nav { gap: clamp(10px, 1.1vw, 16px) !important; }
+  body .site-header .header-actions { margin-left: 0 !important; gap: 12px !important; }
+}
+@media (max-width: 1100px) and (min-width: 761px) {
+  body .site-header { gap: 12px !important; }
+  body .site-header .main-nav { gap: 9px !important; }
+  body .site-header .header-actions { margin-left: 0 !important; gap: 8px !important; }
+}
+body .app-shell .about-page.route-page { color: #111 !important; background: #fff !important; }
+body .app-shell .about-page .about-page-inner { padding-block: clamp(38px, 6vw, 82px) 88px !important; }
+body .app-shell .about-page .route-heading {
+  display: grid !important; grid-template-columns: minmax(0, 1.08fr) minmax(300px, .92fr) !important;
+  align-items: end !important; column-gap: clamp(32px, 6vw, 96px) !important;
+  row-gap: 22px !important; max-width: none !important; margin: 0 0 52px !important;
+}
+body .app-shell .about-page .route-heading .breadcrumb,
+body .app-shell .about-page .route-heading .section-kicker { grid-column: 1 / -1 !important; }
+body .app-shell .about-page .route-heading h1 {
+  grid-column: 1 !important; max-width: 8ch !important; margin: 0 !important; color: #111 !important;
+  font-size: clamp(64px, 8vw, 112px) !important; line-height: .91 !important; letter-spacing: -.065em !important;
+}
+body .app-shell .about-page .route-heading>p {
+  grid-column: 2 !important; max-width: 620px !important; margin: 0 0 8px !important;
+  color: #3c3740 !important; font-size: clamp(20px, 2vw, 28px) !important; line-height: 1.55 !important;
+}
+body .app-shell .about-page .about-story {
+  grid-template-columns: minmax(0, 1.3fr) minmax(280px, 1fr) !important; gap: clamp(28px, 5vw, 72px) !important;
+  align-items: center !important; max-width: none !important; margin: 0 0 56px !important;
+  padding: clamp(24px, 3.4vw, 46px) !important; color: #111 !important; background: #f3eff7 !important;
+}
+body .app-shell .about-page .about-story>p { color: #24202a !important; font-size: clamp(18px, 1.45vw, 22px) !important; line-height: 1.8 !important; }
+body .app-shell .about-page .about-points>div { border-color: #d7d0df !important; }
+body .app-shell .about-page .about-points>div>b,
+body .app-shell .about-page .about-points>div>span { color: #18131e !important; }
+body .app-shell .about-page .idea-section {
+  margin: 0 0 54px !important; padding: clamp(28px, 5vw, 68px) !important;
+  color: #fff !important; background: #111 !important;
+}
+body .app-shell .about-page .idea-section h2,
+body .app-shell .about-page .idea-section p,
+body .app-shell .about-page .idea-card { color: #fff !important; }
+body .app-shell .about-page .idea-card { background: #202024 !important; border-color: #555 !important; }
+body .app-shell .about-page .practical-intro,
+body .app-shell .about-page .practical-grid { margin-top: 34px !important; }
+body .app-shell .quick-info-inner>div:first-child b { white-space: normal !important; }
+@media (max-width: 760px) {
+  body .app-shell .about-page .about-page-inner { width: calc(100% - 36px) !important; padding-block: 32px 58px !important; }
+  body .app-shell .about-page .route-heading { grid-template-columns: 1fr !important; gap: 18px !important; margin-bottom: 32px !important; }
+  body .app-shell .about-page .route-heading h1,
+  body .app-shell .about-page .route-heading>p { grid-column: 1 !important; }
+  body .app-shell .about-page .route-heading h1 { font-size: clamp(52px, 13vw, 78px) !important; }
+  body .app-shell .about-page .route-heading>p { max-width: 100% !important; font-size: 19px !important; }
+  body .app-shell .about-page .about-story { grid-template-columns: 1fr !important; gap: 20px !important; margin-bottom: 34px !important; padding: 22px !important; }
+  body .app-shell .about-page .about-points { grid-template-columns: 1fr !important; }
+  body .app-shell .about-page .idea-section { padding: 25px 20px !important; }
+}
+
+@media (min-width: 761px) {
+  body .site-header .main-nav {
+    flex: 0 0 auto !important; width: max-content !important; margin-left: auto !important;
+    justify-content: flex-end !important; gap: clamp(10px, 1.1vw, 15px) !important;
+  }
+  body .site-header .header-actions {
+    flex: 0 0 auto !important; width: max-content !important;
+    margin-left: clamp(12px, 1.2vw, 18px) !important; gap: 10px !important;
+  }
+}
+body .app-shell .about-page .idea-section {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+  align-items: stretch !important; gap: clamp(24px, 4vw, 56px) !important; background: #111 !important;
+}
+body .app-shell .about-page .idea-card {
+  min-height: 300px !important; padding: clamp(26px, 3vw, 42px) !important;
+  display: flex !important; flex-direction: column !important; justify-content: center !important;
+  gap: 0 !important; overflow: hidden !important; color: #fff !important;
+  background: #1d1d20 !important; border: 1px solid #505055 !important; border-radius: 0 !important; box-shadow: none !important;
+}
+body .app-shell .about-page .idea-card::before,
+body .app-shell .about-page .idea-card::after { display: none !important; content: none !important; }
+body .app-shell .about-page .idea-card .idea-orbit {
+  width: 50px !important; height: 50px !important; min-width: 50px !important; margin: 0 0 16px !important;
+  display: grid !important; place-items: center !important; color: #fff !important;
+  background: #303034 !important; border: 1px solid #68686e !important; border-radius: 0 !important; box-shadow: none !important;
+}
+body .app-shell .about-page .idea-card .idea-orbit img { display: none !important; }
+body .app-shell .about-page .idea-card .idea-orbit::after {
+  position: static !important; width: auto !important; height: auto !important; content: "01" !important;
+  color: #fff !important; font-size: 15px !important; font-weight: 700 !important; border: 0 !important;
+}
+body .app-shell .about-page .idea-card .idea-prompt {
+  max-width: 440px !important; margin: 0 0 12px !important; color: #fff !important;
+  font-size: clamp(25px, 2.5vw, 34px) !important; line-height: 1.2 !important;
+}
+body .app-shell .about-page .idea-card small { color: #d0cfd4 !important; font-size: 15px !important; line-height: 1.6 !important; }
+body .app-shell .about-page .idea-card-top { color: #e4e2e8 !important; }
+@media (max-width: 760px) {
+  body .app-shell .about-page .idea-section { grid-template-columns: 1fr !important; }
+  body .app-shell .about-page .idea-card { min-height: 230px !important; padding: 24px !important; }
+}
