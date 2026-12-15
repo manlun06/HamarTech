@@ -40,3 +40,10 @@ npm run build
 ```
 
 Bygde filer legges i `dist/`. `npm test` kjører prosjektets tester.
+
+## Nedlastinger
+
+- [Last ned den oppdaterte nettsiden uten Node.js](nedlastinger/HamarTech-nettside-oppdatert-uten-Node.zip). Pakk ut ZIP-filen og åpne `index.html` i nettleseren. Eksterne bilder og kart trenger internett.
+- [Last ned dokumentasjon og refleksjon](nedlastinger/HamarTech-dokumentasjon-og-refleksjon.docx).
+
+Konto i den lokale forhåndsvisningen lagres bare i nettleseren på enheten. Billettsalg og betaling er ikke koblet til denne pakken.
